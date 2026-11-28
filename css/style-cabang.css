@@ -1,0 +1,457 @@
+
+/* =====================================
+   HALAMAN CABANG IIK CELLCOM
+===================================== */
+
+.branch-page {
+    background: #f4f0ff;
+    min-height: 100vh;
+}
+
+/* HERO */
+.branch-hero {
+    padding: 20px 5% 10px;
+}
+
+.branch-eyebrow {
+    display: inline-block;
+    padding: 6px 11px;
+    background: #ffcf18;
+    border-radius: 20px;
+    box-shadow: 3px 3px 0 #171717;
+    font-size: 8px;
+    font-weight: 1000;
+}
+
+.branch-hero h1 {
+    margin: 15px 0 10px;
+    font-size: 19px;
+    font-weight: 1000;
+    line-height: 1.3;
+}
+
+.branch-hero h1 span {
+    color: #ed252d;
+}
+
+.branch-hero p {
+    font-size: 10px;
+    line-height: 1.6;
+    color: #514b43;
+}
+
+/* FILTER */
+.branch-filter {
+    display: flex;
+    gap: 6px;
+    padding: 5px 5%;
+    overflow-x: auto;
+}
+
+.filter-btn {
+    flex: 1;
+    min-width: 0;
+    padding: 9px 7px;
+    color: #171717;
+    background: #e9e5ef;
+    border: 0;
+    border-radius: 9px 12px 8px 11px;
+    box-shadow: 2px 3px 0 #171717;
+    font-size: 8px;
+    font-weight: 900;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.filter-btn.active {
+    color: white;
+    background: #25242b;
+    box-shadow: 3px 4px 0 #ffcf18;
+}
+
+/* LIST CABANG */
+.branch-list {
+    padding: 12px 5%;
+}
+
+.outlet-card {
+    margin-bottom: 20px;
+    padding: 7px;
+    background: white;
+    border: none;
+    border-radius: 14px 11px 16px 12px;
+    box-shadow: 4px 5px 0 #171717;
+    overflow: hidden;
+}
+
+/* FOTO OUTLET */
+.outlet-photo {
+    position: relative;
+    padding-bottom: 20px;
+    background: #f0edf7;
+}
+
+.outlet-photo img {
+    display: block;
+    width: 100%;
+    height: 155px;
+    object-fit: cover;
+    border-radius: 9px 8px 10px 7px;
+}
+
+.outlet-photo-label {
+    position: absolute;
+    left: 8px;
+    bottom: 9px;
+    padding: 5px 9px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 2px 3px 0 #171717;
+    font-size: 7px;
+    font-weight: 900;
+}
+
+/* ISI OUTLET */
+.outlet-content {
+    padding: 10px 5px 5px;
+}
+
+/* JAM BUKA */
+.outlet-hours {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px;
+    background: #f2eff9;
+    border-radius: 9px 12px 8px 11px;
+}
+
+.hours-icon {
+    color: #ed252d;
+    font-size: 16px;
+}
+
+.outlet-hours div {
+    flex: 1;
+}
+
+.outlet-hours small,
+.outlet-hours strong {
+    display: block;
+}
+
+.outlet-hours small {
+    margin-bottom: 3px;
+    font-size: 7px;
+    font-weight: 1000;
+}
+
+.outlet-hours strong {
+    font-size: 8px;
+}
+
+.open-status {
+    padding: 4px 7px;
+    color: #15934b;
+    background: #d7f6e2;
+    border-radius: 15px;
+    font-size: 7px;
+    font-weight: 1000;
+}
+
+/* LAYANAN */
+.outlet-service-title {
+    margin: 14px 0 8px;
+    color: #d7192d;
+    font-size: 9px;
+    font-weight: 1000;
+}
+
+.outlet-services {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.outlet-services li {
+    position: relative;
+    padding-left: 16px;
+    font-size: 8px;
+    line-height: 1.45;
+    font-weight: 600;
+}
+
+.outlet-services li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #16a34a;
+    font-weight: 1000;
+}
+
+.outlet-services li.special-service::before {
+    content: "⊗";
+    color: #ed252d;
+}
+
+/* FASILITAS */
+.outlet-facility {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 12px;
+    padding: 10px;
+    background: #fff4cf;
+    border-radius: 9px 12px 8px 11px;
+}
+
+.outlet-facility > span {
+    color: #8c7413;
+    font-size: 17px;
+}
+
+.outlet-facility p {
+    font-size: 8px;
+    line-height: 1.5;
+    color: #514b43;
+}
+
+.special-facility {
+    background: #fff0ef;
+}
+
+.special-facility > span {
+    color: #ed252d;
+}
+
+/* TOMBOL OUTLET */
+.outlet-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 13px;
+}
+
+.outlet-wa,
+.outlet-maps {
+    display: block;
+    padding: 10px;
+    text-align: center;
+    text-decoration: none;
+    border: none;
+    border-radius: 9px 12px 8px 11px;
+    box-shadow: 2px 3px 0 #171717;
+    font-size: 8px;
+    font-weight: 1000;
+}
+
+.outlet-wa {
+    color: white;
+    background: #20c66a;
+}
+
+.outlet-maps {
+    color: #25242b;
+    background: #e9e5ef;
+}
+
+/* GALERI */
+.branch-gallery {
+    padding: 10px 5% 20px;
+}
+
+.gallery-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.gallery-heading h2 {
+    font-size: 10px;
+    font-weight: 1000;
+}
+
+.gallery-heading span {
+    color: #8c7413;
+    font-size: 7px;
+    font-weight: 1000;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+}
+
+.gallery-grid figure {
+    margin: 0;
+    padding: 6px;
+    background: white;
+    border-radius: 10px 13px 9px 12px;
+    box-shadow: 3px 4px 0 #171717;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 85px;
+    display: block;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.gallery-grid figcaption {
+    padding: 7px 2px 3px;
+    text-align: center;
+    font-size: 7px;
+    font-weight: 900;
+}
+
+/* DELIVERY */
+.delivery-section {
+    margin: 0 5% 22px;
+    padding: 16px 13px;
+    background: #ffcf18;
+    border-radius: 14px 11px 16px 12px;
+    box-shadow: 4px 5px 0 #171717;
+}
+
+.delivery-label {
+    display: inline-block;
+    padding: 6px 9px;
+    color: white;
+    background: #ed252d;
+    border-radius: 20px;
+    box-shadow: 2px 3px 0 #171717;
+    font-size: 7px;
+    font-weight: 1000;
+}
+
+.delivery-section h2 {
+    margin: 12px 0 7px;
+    font-size: 13px;
+    line-height: 1.4;
+    font-weight: 1000;
+}
+
+.delivery-section > p {
+    font-size: 9px;
+    line-height: 1.55;
+}
+
+.delivery-info {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+    padding: 10px;
+    background: white;
+    border-radius: 10px 13px 9px 12px;
+    box-shadow: 2px 3px 0 #171717;
+}
+
+.delivery-info span {
+    color: #ed252d;
+    font-size: 16px;
+}
+
+.delivery-info p {
+    font-size: 8px;
+    line-height: 1.5;
+}
+
+/* CTA */
+.branch-cta {
+    margin: 0 5% 25px;
+    padding: 19px 13px;
+    color: white;
+    background: #303036;
+    border-radius: 14px 11px 16px 12px;
+    box-shadow: 4px 5px 0 #ffcf18;
+    text-align: center;
+}
+
+.cta-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 9px;
+    color: #171717;
+    background: #ffcf18;
+    border-radius: 50%;
+    font-size: 18px;
+}
+
+.branch-cta > span {
+    color: #ffcf18;
+    font-size: 8px;
+    font-weight: 1000;
+}
+
+.branch-cta h2 {
+    margin: 9px 0;
+    font-size: 15px;
+    font-weight: 1000;
+}
+
+.branch-cta p {
+    margin-bottom: 13px;
+    color: #dedbe5;
+    font-size: 9px;
+    line-height: 1.5;
+}
+
+.cta-button {
+    display: block;
+    padding: 12px;
+    color: #171717;
+    background: #ffcf18;
+    border-radius: 9px 12px 8px 11px;
+    box-shadow: 2px 3px 0 #171717;
+    text-decoration: none;
+    font-size: 9px;
+    font-weight: 1000;
+}
+
+/* RESPONSIVE */
+@media (min-width: 768px) {
+    .branch-hero,
+    .branch-filter,
+    .branch-list,
+    .branch-gallery {
+        max-width: 650px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .branch-list {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+        gap: 18px;
+    }
+
+    .outlet-card {
+        margin-bottom: 10px;
+    }
+
+    .outlet-photo img {
+        height: 190px;
+    }
+
+    .delivery-section,
+    .branch-cta {
+        max-width: 650px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .gallery-grid img {
+        height: 150px;
+    }
+}

@@ -1,0 +1,120 @@
+    .about-main,
+    .contact-page main {
+        max-width: 1200px;
+    }
+
+    .header {
+        padding-left: max(7%, calc((100% - 1200px) / 2));
+        padding-right: max(7%, calc((100% - 1200px) / 2));
+    }
+
+/* =========================================
+   MENCEGAH OVERFLOW
+========================================= */
+
+button,
+input,
+textarea,
+select {
+    max-width: 100%;
+}
+
+.feature-list > *,
+.catalog-grid > *,
+.services-list > *,
+.branch-list > * {
+    min-width: 0;
+}
+/* FIX TOMBOL WHATSAPP TENTANG KAMI */
+body.about-page .about-cta .about-cta-button {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+
+    background: #ffda35 !important;
+    color: #171717 !important;
+
+    padding: 13px 10px !important;
+    text-align: center !important;
+    border-radius: 10px 14px 10px 13px !important;
+    box-shadow: 3px 4px 0 #171717 !important;
+}
+/* =========================================
+   MENU DRAWER FOOTER - SERAGAM DI SEMUA HALAMAN
+   Chat WhatsApp Kami + teks footer
+========================================= */
+.menu-drawer > .menu-footer {
+    width: calc(100% + 32px) !important;
+    flex: 0 0 auto !important;
+    margin: auto -16px 0 !important;
+    padding: 16px 16px 18px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+    gap: 9px !important;
+    box-sizing: border-box !important;
+    background: #f4f1fa !important;
+}
+
+.menu-drawer > .menu-footer > .menu-wa {
+    width: 100% !important;
+    min-width: 0 !important;
+    height: 49px !important;
+    min-height: 49px !important;
+    max-height: 49px !important;
+    padding: 0 12px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex: 0 0 49px !important;
+    box-sizing: border-box !important;
+    font-family: 'Nunito', sans-serif !important;
+    font-size: 14px !important;
+    line-height: 1 !important;
+    font-weight: 800 !important;
+    text-align: center !important;
+    white-space: nowrap !important;
+}
+
+.menu-drawer > .menu-footer > strong {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 !important;
+    font-size: 10px !important;
+    line-height: 1.3 !important;
+    text-align: center !important;
+}
+
+.menu-drawer > .menu-footer > small {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 !important;
+    font-size: 9px !important;
+    line-height: 1.3 !important;
+    text-align: center !important;
+}
+
+/* =========================================
+   FIX CTA HALAMAN LAYANAN - SEJAJAR DENGAN INDEX
+   Kotak merah rata tengah dan tombol WA selebar area dalam
+========================================= */
+.services-cta {
+    display: block !important;
+    width: 88% !important;
+    max-width: 650px !important;
+    margin: 10px auto 25px !important;
+    box-sizing: border-box !important;
+    text-align: center !important;
+}
+
+.services-cta > .btn-yellow {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+}

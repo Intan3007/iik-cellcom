@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#faf7ff">
+    <title>Service & Repair | IIK CELLCOM</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style-service.css">
+    <link rel="stylesheet" href="../css/style-border-iik.css">
+    <link rel="stylesheet" href="../css/style-layout.css">
+</head>
+<body class="service-page">
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="../index.html" class="brand">
+            <img src="../assets/logo/logo.png" alt="Logo IIK CELLCOM">
+            <div class="brand-text">
+                <h2>IIK CELLCOM</h2>
+                <span>SERVICE CENTER</span>
+            </div>
+        </a>
+
+        <div class="header-actions">
+            <button class="hamburger" id="menuBtn" aria-label="Buka menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- MENU OVERLAY -->
+<div class="menu-overlay" id="menuOverlay"></div>
+
+<!-- MENU DRAWER -->
+<aside class="menu-drawer" id="menuDrawer">
+
+    <!-- HEADER MENU -->
+    <div class="menu-heading">
+        <h2>Menu Layanan <span></span></h2>
+
+        <button
+            type="button"
+            id="closeMenu"
+            aria-label="Tutup menu">
+            ×
+        </button>
+    </div>
+        <nav class="menu-list">
+            
+            <a href="../index.html" class="menu-link">
+        <img src="../assets/icons/menu-home.png" alt="">
+        <span>Beranda</span>
+        <span class="menu-arrow">›</span>
+    </a>
+
+    <a href="layanan.html" class="menu-link">
+        <img src="../assets/icons/menu-layanan.png" alt="">
+        <span>Layanan</span>
+        <span class="menu-arrow">›</span>
+    </a>
+
+    <a href="service.html" class="menu-link active">
+        <img src="../assets/icons/menu-service.png" alt="">
+        <span>Service</span>
+        <span class="menu-arrow">›</span>
+    </a>
+
+    <a href="cabang.html" class="menu-link">
+        <img src="../assets/icons/menu-cabang.png" alt="">
+        <span>Cabang</span>
+        <span class="menu-arrow">›</span>
+    </a>
+
+    <a href="tentang.html" class="menu-link">
+        <img src="../assets/icons/menu-tentang.png" alt="">
+        <span>Tentang Kami</span>
+        <span class="menu-arrow">›</span>
+    </a>
+
+    <a href="kontak.html" class="menu-link">
+        <img src="../assets/icons/menu-kontak.png" alt="">
+        <span>Kontak</span>
+        <span class="menu-arrow">›</span>
+    </a>
+        </nav>
+        <div class="menu-footer">
+            <strong>SERVICE? IIK CELLCOM AJA!!</strong>
+            <small>Solusi Cepat HP & Komputer © 2026</small>
+        </div>
+    </aside>
+
+    <main>
+        <!-- HERO -->
+        <section class="repair-hero">
+            <div class="repair-promo">EXPRESS REPAIR • TRANSPARAN • BERGARANSI RESMI</div>
+            <span class="repair-label">Spesialis Servis HP & Laptop</span>
+            <span class="repair-warranty">GARANSI!</span>
+            <h1>Service? IIK CELLCOM AJA!!</h1>
+            <p>Gadget rusak jangan langsung dibuang! Bawa ke IIK CELLCOM, dicek sampai tuntas dengan pengerjaan transparan, suku cadang teruji, dan teknisi berpengalaman.</p>
+            <div class="repair-hero-stats">
+                <div><strong>Waktu</strong><span>Bisa Ditunggu</span></div>
+                <div><strong>Biaya Cek</strong><span>100% Gratis</span></div>
+            </div>
+        </section>
+
+        <!-- SERVICE LIST -->
+        <section class="repair-section">
+            <div class="repair-section-title">
+                <span class="section-number">01</span>
+                <h2>Layanan Reparasi Kami</h2>
+            </div>
+
+            <article class="repair-card">
+                <div class="repair-photo-wrap">
+                    <img class="repair-photo" src="../assets/images/service-hp.png" alt="Teknisi sedang memperbaiki handphone">
+                    <span class="photo-pop photo-pop-top">
+                            ⚡ Pengerjaan Cepat
+                    </span>
+
+                    <span class="photo-pop photo-pop-location">
+                            📍 Tangerang &amp; Serang
+                    </span>
+                </div>
+                <div class="repair-card-content">
+                    <h3>Reparasi Handphone (HP)</h3>
+                    <span class="repair-subtitle">KERUSAKAN YANG SERING DITANGANI:</span>
+
+                    <div class="repair-item">
+                        <strong>Ganti LCD & Touchscreen Pecah</strong>
+                        <p>Retak, bergaris, blank, ghost touch</p>
+                    </div>
+                    <div class="repair-item">
+                        <strong>Baterai Drop & Kembung</strong>
+                        <p>Cepat habis, mati mendadak, kembung</p>
+                    </div>
+                    <div class="repair-item">
+                        <strong>Port Charger Longgar / Mati</strong>
+                        <p>Tidak mengisi, harus digoyang, IC charging short</p>
+                    </div>
+                    <div class="repair-item">
+                        <strong>Mati Total & Kena Air</strong>
+                        <p>Pembersihan korosi, ultrasonik, reballing IC power</p>
+                    </div>
+                    <div class="repair-item">
+                        <strong>Software & Bootloop</strong>
+                        <p>Mentok logo, lupa pola/PIN, instal ulang</p>
+                    </div>
+                    <div class="repair-item">
+                        <strong>Kamera & Audio</strong>
+                        <p>Lensa buram, getar rusak, mic atau speaker bermasalah</p>
+                    </div>
+                    <div class="repair-item">
+                        <strong>WiFi & Jaringan</strong>
+                        <p>IC WiFi rusak, WiFi tidak aktif, sinyal hilang</p>
+                    </div>
+                    <div class="repair-wait">Kerusakan ringan bisa ditunggu 30–60 menit! <span>◷</span></div>
+                </div>
+            </article>
+
+            <article class="repair-card laptop-card">
+                <div class="repair-photo-wrap laptop-photo-wrap">
+                    <img class="repair-photo" src="../assets/images/service-laptop.png" alt="Teknisi sedang memperbaiki laptop">
+                    <span class="photo-pop photo-pop-top">
+                         💻 Laptop Lemot? Bikin Ngebut Lagi!
+                    </span>
+
+                    <span class="photo-pop photo-pop-location">
+                        📍 Khusus Cabang Serang
+                    </span>
+                </div>
+                <div class="repair-card-content">
+                    <div class="laptop-heading">
+                        <h3>Reparasi Laptop</h3>
+                        <span>Laptop Anti Lemot</span>
+                    </div>
+                    <span class="repair-subtitle">SPESIALIS MASALAH LAPTOP:</span>
+
+                    <div class="laptop-item">
+                        <strong>Upgrade SSD & RAM</strong>
+                        <p>Laptop lemot jadi lebih cepat</p>
+                    </div>
+                    <div class="laptop-item">
+                        <strong>Instal Ulang OS</strong>
+                        <p>Windows original dan aplikasi siap pakai</p>
+                    </div>
+                    <div class="laptop-item">
+                        <strong>Ganti Layar / LCD</strong>
+                        <p>Layar pecah, blank, atau flickering</p>
+                    </div>
+                    <div class="laptop-item">
+                        <strong>Ganti Keyboard</strong>
+                        <p>Tombol macet atau tidak berfungsi</p>
+                    </div>
+                    <div class="laptop-item">
+                        <strong>Deep Cleaning & Ganti Thermal Paste</strong>
+                        <p>Atasi debu dan overheat</p>
+                    </div>
+                    <div class="laptop-item">
+                        <strong>Engsel Patah & Ganti Baterai</strong>
+                        <p>Perbaikan engsel dan baterai tidak mengisi</p>
+                    </div>
+                    <div class="laptop-note">Unit laptop dapat langsung diantar ke Store Serang <span>♥</span></div>
+                </div>
+            </article>
+        </section>
+
+        <!-- TRUST / STANDARDS -->
+        <section class="repair-standards">
+            <div class="repair-section-title">
+                <span class="section-number">02</span>
+                <h2>Standar Kejujuran IIK CELLCOM</h2>
+            </div>
+            <div class="standards-grid">
+                <article class="standard-card">
+                    <span class="standard-mark yellow"></span>
+                    <h3>Free Cek Awal</h3>
+                    <p>Pengecekan kerusakan tanpa dipungut biaya sebelum tindakan servis.</p>
+                </article>
+                <article class="standard-card">
+                    <span class="standard-mark red"></span>
+                    <h3>Garansi</h3>
+                    <p>Jaminan sesuai cakupan pengerjaan. Rusak kembali? Kami perbaiki tuntas!</p>
+                </article>
+                <article class="standard-card">
+                    <span class="standard-mark lavender"></span>
+                    <h3>Sparepart Premium</h3>
+                    <p>Hanya menggunakan komponen teruji, bukan suku cadang kaleng-kaleng.</p>
+                </article>
+                <article class="standard-card">
+                    <span class="standard-mark cream"></span>
+                    <h3>Teknisi Ahli</h3>
+                    <p>Pengerjaan presisi, baut terpasang lengkap, dan rapi luar dalam.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- FREE CONSULTATION -->
+        <section class="repair-consult">
+            <div class="repair-section-title">
+                <span class="section-number">03</span>
+                <h2>Konsultasi Kerusakan Gratis</h2>
+            </div>
+
+            <div class="consult-box">
+                <h3>Punya HP atau Laptop rusak?</h3>
+                <p>Ceritakan gejalanya sekarang, kami beri perkiraan solusi & estimasi biaya transparan!</p>
+
+                <form class="consult-form" id="repairForm">
+                    <label for="deviceType">1. PILIH TIPE PERANGKAT</label>
+                    <div class="device-choice">
+                        <label><input type="radio" name="device" value="Handphone (HP)" checked> Handphone (HP)</label>
+                        <label><input type="radio" name="device" value="Laptop"> Laptop</label>
+                    </div>
+
+                    <label for="deviceModel">2. MERK & MODEL SERI</label>
+                    <input id="deviceModel" name="model" type="text" placeholder="Misal: iPhone 11 / ASUS TUF / Redmi Note 12">
+
+                    <label for="issueDetail">3. GEJALA / MASALAH KERUSAKAN</label>
+                    <textarea id="issueDetail" name="issue" rows="3" placeholder="Misal: Layar bergaris hijau setelah jatuh, baterai kembung..."></textarea>
+
+                    <button type="button" class="btn-yellow" id="openWaModal">
+                         Kirim Pesan WhatsApp<br>Sekarang
+                    </button>
+                    <small>Respon cepat teknisi via WhatsApp Official IIK CELLCOM</small>
+                </form>
+            </div>
+        </section>
+
+        <!-- VISIT CTA -->
+        <section class="visit-card">
+            <span class="visit-icon">●</span>
+            <div>
+                <h3>Mau Langsung Datang?</h3>
+                <p>Store buka setiap hari di Tangerang & Serang. Cek cabang terdekat untuk servis Anda.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- WHATSAPP BRANCH POPUP -->
+    <div class="wa-modal" id="waModal">
+        <div class="wa-modal-content">
+
+            <button class="wa-close" id="closeWaModal">&times;</button>
+
+            <span class="wa-label">WHATSAPP OFFICIAL</span>
+
+            <h2>Hubungi IIK CELLCOM</h2>
+
+            <p>Pilih cabang yang ingin kamu hubungi.</p>
+
+            <a href="https://wa.me/6285773449400"
+               target="_blank"
+               class="wa-branch">
+                <strong>Konter Serang</strong>
+                <span>0857-7344-9400</span>
+                <b>Chat WhatsApp →</b>
+            </a>
+
+            <a href="https://wa.me/628997642266"
+                target="_blank"
+                class="wa-branch">
+                <strong>Konter Tangerang</strong>
+                <span>0899-7642-266</span>
+                <b>Chat WhatsApp →</b>
+            </a>
+
+              <small>IIK CELLCOM • SERVICE CENTER</small>
+
+        </div>
+    </div>
+
+    <footer class="footer">
+        <span class="footer-label">SOLUSI GADGET JUARA</span>
+        <h2>Service? IIK CELLCOM AJA!!</h2>
+        <div class="footer-benefits">
+            <span>Cepat</span><span>Transparan</span><span>Bergaransi</span>
+        </div>
+        <small>© 2026 IIK CELLCOM Indonesia. All Rights Reserved.</small>
+    </footer>
+
+    <script src="../js/script.js"></script>
+    <script>
+        const repairForm = document.getElementById("repairForm");
+        if (repairForm) {
+            repairForm.addEventListener("submit", function (event) {
+                event.preventDefault();
+                const device = repairForm.querySelector('input[name="device"]:checked')?.value || "Perangkat";
+                const model = document.getElementById("deviceModel").value.trim();
+                const issue = document.getElementById("issueDetail").value.trim();
+                const message = `Halo IIK CELLCOM, saya ingin konsultasi servis.%0A perangkat: ${encodeURIComponent(device)}%0AModel: ${encodeURIComponent(model || "-")}%0AKeluhan: ${encodeURIComponent(issue || "-")}`;
+                window.open("https://wa.me/?text=" + message, "_blank");
+            });
+        }
+    </script>
+</body>
+</html>

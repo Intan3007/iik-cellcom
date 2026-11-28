@@ -1,0 +1,345 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cabang IIK CELLCOM</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style-cabang.css">
+    <link rel="stylesheet" href="../css/style-border-iik.css">
+    <link rel="stylesheet" href="../css/style-layout.css">
+</head>
+
+<body class="branch-page">
+
+<header class="header">
+    <a href="../index.html" class="brand">
+        <img src="../assets/logo/logo.png" alt="Logo IIK CELLCOM">
+        <div class="brand-text">
+            <h2>IIK CELLCOM</h2>
+            <span>SERVICE CENTER</span>
+        </div>
+    </a>
+
+    <div class="header-actions">
+        <button class="hamburger" id="menuBtn">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<!-- MENU OVERLAY -->
+<div class="menu-overlay" id="menuOverlay"></div>
+
+<!-- MENU DRAWER -->
+<aside class="menu-drawer" id="menuDrawer">
+
+    <!-- HEADER MENU -->
+    <div class="menu-heading">
+        <h2>Menu Layanan <span></span></h2>
+
+        <button
+            type="button"
+            id="closeMenu"
+            aria-label="Tutup menu">
+            ×
+        </button>
+    </div>
+
+    <nav>  
+        <a href="../index.html" class="menu-link">
+        <img src="../assets/icons/menu-home.png" alt="">
+        <span>Beranda</span>
+        <span class="menu-arrow">›</span>
+    </a>
+
+    <a href="layanan.html" class="menu-link">
+        <img src="../assets/icons/menu-layanan.png" alt="">
+        <span>Layanan</span>
+        <span class="menu-arrow">›</span>
+    </a>
+
+    <a href="service.html" class="menu-link">
+        <img src="../assets/icons/menu-service.png" alt="">
+        <span>Service</span>
+        <span class="menu-arrow">›</span>
+    </a>
+
+    <a href="cabang.html" class="menu-link active">
+        <img src="../assets/icons/menu-cabang.png" alt="">
+        <span>Cabang</span>
+        <span class="menu-arrow">›</span>
+    </a>
+
+    <a href="tentang.html" class="menu-link">
+        <img src="../assets/icons/menu-tentang.png" alt="">
+        <span>Tentang Kami</span>
+        <span class="menu-arrow">›</span>
+    </a>
+
+    <a href="kontak.html" class="menu-link">
+        <img src="../assets/icons/menu-kontak.png" alt="">
+        <span>Kontak</span>
+        <span class="menu-arrow">›</span>
+    </a>
+    </nav>
+
+    <div class="menu-footer">
+        <strong>SERVICE? IIK CELLCOM AJA!!</strong>
+        <small>Solusi Cepat HP & Komputer © 2026</small>
+    </div>
+</aside>
+
+<main>
+
+    <!-- HERO -->
+    <section class="branch-hero">
+        <span class="branch-eyebrow">📍 OUTLET RESMI KAMI</span>
+
+        <h1>Kunjungi Cabang <span>IIK CELLCOM</span></h1>
+
+        <p>
+            Dekat, ramah, dan siap melayani kebutuhan servis gadget
+            dan transaksi digitalmu setiap hari!
+        </p>
+    </section>
+
+    <!-- FILTER CABANG -->
+    <section class="branch-filter">
+        <button class="filter-btn active" data-filter="all">
+            Semua Cabang (2)
+        </button>
+        <button class="filter-btn" data-filter="tangerang">
+            Tangerang
+        </button>
+        <button class="filter-btn" data-filter="serang">
+            Serang
+        </button>
+    </section>
+
+    <!-- DAFTAR CABANG -->
+    <section class="branch-list">
+
+        <!-- TANGERANG -->
+        <article class="outlet-card" data-branch="tangerang">
+
+            <div class="outlet-photo">
+                <img src="../assets/images/cabang-tangerang.jpeg"
+                     alt="Outlet IIK CELLCOM Tangerang">
+
+                <span class="outlet-photo-label">
+                    🟢 Unit Teknisi HP Siap Standby
+                </span>
+            </div>
+
+            <div class="outlet-content">
+
+                <div class="outlet-hours">
+                    <span class="hours-icon">▦</span>
+                    <div>
+                        <small>JADWAL BUKA</small>
+                        <strong>Buka Setiap Hari (09.00 – 22.00)</strong>
+                    </div>
+                    <span class="open-status">BUKA</span>
+                </div>
+
+                <h3 class="outlet-service-title">
+                    LAYANAN UTAMA DI CABANG INI
+                </h3>
+
+                <ul class="outlet-services">
+                    <li>Service & Reparasi Handphone (HP) All Brand</li>
+                    <li>Pulsa, Kuota Data & Semua Layanan Digital</li>
+                    <li>Top Up E-Wallet & Transfer Uang Kilat</li>
+                    <li>Penjualan Aksesoris & Perlengkapan Gadget</li>
+                </ul>
+
+                <div class="outlet-facility">
+                    <span>▤</span>
+                    <p>
+                        <strong>Fasilitas Outlet:</strong>
+                        Tempat tunggu santai nyaman & konsultasi teknisi
+                        langsung di tempat.
+                    </p>
+                </div>
+
+                <div class="outlet-actions">
+                    <a href="#" class="outlet-wa">
+                        ▤ Chat Admin Tangerang (WhatsApp)
+                    </a>
+
+                    <a target="_blank"
+                       href="https://maps.app.goo.gl/bH1Ah2bqmnm7BosY6"
+                       class="outlet-maps">
+                        ◈ Petunjuk Arah / Hubungi Toko
+                    </a>
+                </div>
+
+            </div>
+        </article>
+
+        <!-- SERANG -->
+        <article class="outlet-card" data-branch="serang">
+
+            <div class="outlet-photo">
+                <img src="../assets/images/cabang-serang.jpeg"
+                     alt="Outlet IIK CELLCOM Serang">
+
+                <span class="outlet-photo-label">
+                    🔴 Lab Komputer & HP Lengkap
+                </span>
+            </div>
+
+            <div class="outlet-content">
+
+                <div class="outlet-hours">
+                    <span class="hours-icon">▦</span>
+                    <div>
+                        <small>JADWAL BUKA</small>
+                        <strong>Buka Setiap Hari (10.00 – 23.00)</strong>
+                    </div>
+                    <span class="open-status">BUKA</span>
+                </div>
+
+                <h3 class="outlet-service-title">
+                    LAYANAN UTAMA DI CABANG INI
+                </h3>
+
+                <ul class="outlet-services">
+                    <li>Service & Reparasi Handphone (HP)</li>
+                    <li class="special-service">
+                        Service Laptop, Notebook & Komputer
+                        (Spesialis Upgrade SSD & Keyboard)
+                    </li>
+                    <li>Pulsa, Paket Data & Token Listrik</li>
+                    <li>Top Up E-Wallet & Transfer Antar Bank</li>
+                    <li>Aksesoris Komplit (Charger, Case, Headset, Audio)</li>
+                </ul>
+
+                <div class="outlet-facility special-facility">
+                    <span>▣</span>
+                    <p>
+                        <strong>Fasilitas Khusus:</strong>
+                        Meja service teknisi laptop terpisah & layanan
+                        cek gratis kerusakan langsung!
+                    </p>
+                </div>
+
+                <div class="outlet-actions">
+                    <a href="#" class="outlet-wa">
+                        ▤ Chat Admin Serang (WhatsApp)
+                    </a>
+
+                    <a target="_blank"
+                       href="https://maps.app.goo.gl/sbVFuSz1nm4Aavir9"
+                        class="outlet-maps">
+                        ◈ Petunjuk Arah / Hubungi Toko
+                    </a>
+                </div>
+
+            </div>
+        </article>
+
+    </section>
+
+    <!-- GALERI -->
+    <section class="branch-gallery">
+
+        <div class="gallery-heading">
+            <h2>Suasana & Layanan Toko</h2>
+            <span>100% TERPERCAYA</span>
+        </div>
+
+        <div class="gallery-grid">
+            <figure>
+                <img src="../assets/images/teknisi-ramah.png"
+                     alt="Teknisi IIK CELLCOM">
+                <figcaption>Teknisi Ramah & Ahli</figcaption>
+            </figure>
+
+            <figure>
+                <img src="../assets/images/aksesoris-toko.png"
+                     alt="Aksesoris gadget IIK CELLCOM">
+                <figcaption>Aksesoris Original Lengkap</figcaption>
+            </figure>
+        </div>
+
+    </section>
+
+    <!-- LAYANAN ANTAR JEMPUT -->
+    <section class="delivery-section">
+
+        <span class="delivery-label">♧ LAYANAN ANTAR JEMPUT</span>
+
+        <h2>Bisa Kirim Unit via Oj ek Online atau Kurir!</h2>
+
+        <p>
+            Lagi sibuk atau tidak sempat keluar rumah di Tangerang &
+            Serang? Kamu bisa kirim unit HP atau Laptop kamu langsung
+            menggunakan GoSend, GrabExpress, atau ekspedisi terpercaya.
+        </p>
+
+        <div class="delivery-info">
+            <span>ⓘ</span>
+            <p>
+                <strong>Apakah bisa kirim barang lewat ekspedisi?</strong>
+                Bisa banget! Konfirmasi dulu via WhatsApp admin cabang
+                pilihanmu untuk instruksi packing aman & pencatatan keluhan.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- CTA -->
+    <section class="branch-cta">
+
+        <div class="cta-icon">▦</div>
+
+        <span>SOLUSI HP & KOMPUTER TERDEKAT</span>
+
+        <h2>Service? IIK CELLCOM AJA!!</h2>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <span class="footer-label">SOLUSI GADGET JUARA</span>
+    <h2>Service? IIK CELLCOM AJA!!</h2>
+
+    <div class="footer-benefits">
+        <span>Cepat</span>
+        <span>Transparan</span>
+        <span>Bergaransi</span>
+    </div>
+
+    <small>© 2026 IIK CELLCOM Indonesia. All Rights Reserved.</small>
+</footer>
+
+<script src="../js/script.js"></script>
+
+<script>
+    // Filter cabang
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const outletCards = document.querySelectorAll(".outlet-card");
+
+    filterButtons.forEach(button => {
+        button.addEventListener("click", () => {
+            filterButtons.forEach(btn => btn.classList.remove("active"));
+            button.classList.add("active");
+
+            const filter = button.dataset.filter;
+
+            outletCards.forEach(card => {
+                card.style.display =
+                    filter === "all" || card.dataset.branch === filter
+                    ? "block"
+                    : "none";
+            });
+        });
+    });
+</script>
+
+</body>
+</html>

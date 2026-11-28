@@ -1,0 +1,1021 @@
+/* ================================
+   HALAMAN SERVICE & REPAIR
+================================ */
+
+.service-page {
+    background: var(--lavender);
+    min-height: 100vh;
+}
+
+.repair-hero {
+    position: relative;
+    margin: 12px 5% 18px;
+    padding: 14px;
+    background: #fff;
+    border: 1.5px solid var(--black);
+    border-radius: 14px 11px 15px 10px;
+    box-shadow: 3px 4px 0 var(--black);
+    overflow: hidden;
+}
+
+.repair-promo {
+    margin: -14px -14px 13px;
+    padding: 7px 12px;
+    color: #fff;
+    background: var(--yellow);
+    border-bottom: 1.5px solid var(--black);
+    font-size: 7px;
+    font-weight: 1000;
+    letter-spacing: .25px;
+}
+
+.repair-label {
+    display: inline-block;
+    padding: 5px 8px;
+    background: var(--yellow);
+    border: 1px solid var(--black);
+    border-radius: 20px;
+    font-size: 8px;
+    font-weight: 1000;
+}
+
+.repair-warranty {
+    position: absolute;
+    top: 38px;
+    right: 10px;
+    padding: 5px 8px;
+    color: white;
+    background: var(--red);
+    border: 1px solid var(--black);
+    border-radius: 8px 10px 7px 9px;
+    font-size: 7px;
+    font-weight: 1000;
+    transform: rotate(5deg);
+}
+
+.repair-hero h1 {
+    max-width: 310px;
+    margin: 10px 0 7px;
+    color: var(--red);
+    font-size: 23px;
+    line-height: 1.05;
+    font-weight: 1000;
+}
+
+.repair-hero p {
+    font-size: 9px;
+    line-height: 1.55;
+    font-weight: 600;
+}
+
+.repair-hero-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7px;
+    margin-top: 12px;
+}
+
+.repair-hero-stats div {
+    padding: 7px 5px;
+    text-align: center;
+    background: #fff5c9;
+    border-radius: 8px;
+}
+
+.repair-hero-stats strong,
+.repair-hero-stats span {
+    display: block;
+}
+
+.repair-hero-stats strong {
+    font-size: 9px;
+    font-weight: 1000;
+}
+
+.repair-hero-stats span {
+    font-size: 8px;
+    font-weight: 800;
+}
+
+.repair-section,
+.repair-standards,
+.repair-consult {
+    padding: 10px 5% 20px;
+}
+
+.repair-section-title {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+
+.section-number {
+    width: 20px;
+    height: 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 20px;
+    color: white;
+    background: var(--red);
+    border: 1px solid var(--black);
+    border-radius: 6px 8px 5px 7px;
+    font-size: 8px;
+    font-weight: 1000;
+}
+
+.repair-section-title h2 {
+    font-size: 13px;
+    line-height: 1.15;
+    font-weight: 1000;
+}
+
+.repair-card {
+    position: relative;
+    margin-bottom: 15px;
+    padding: 7px;
+    background: white;
+    border: 1.5px solid var(--black);
+    border-radius: 12px 10px 13px 9px;
+    box-shadow: 3px 4px 0 var(--black);
+}
+
+.repair-photo {
+    display: block;
+    width: 100%;
+    height: 125px;
+    object-fit: cover;
+    border-radius: 7px 6px 8px 5px;
+    background: #e7e2d8;
+}
+
+.repair-location {
+    position: relative;
+    width: fit-content;
+    margin-top: -18px;
+    margin-left: 5px;
+    padding: 4px 7px;
+    color: var(--black);
+    background: var(--yellow);
+    border: 1px solid var(--black);
+    border-radius: 5px;
+    font-size: 7px;
+    font-weight: 1000;
+}
+
+.laptop-location {
+    color: white;
+    background: var(--red);
+}
+
+.repair-card-content {
+    padding: 10px 5px 5px;
+}
+
+.repair-card-content h3 {
+    margin-bottom: 9px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 1000;
+}
+
+.repair-subtitle {
+    display: block;
+    margin: 4px 0 8px;
+    color: var(--red);
+    font-size: 7px;
+    font-weight: 1000;
+    letter-spacing: .2px;
+}
+
+.repair-item {
+    margin-bottom: 8px;
+}
+
+.repair-item strong {
+    display: inline-block;
+    padding: 5px 7px;
+    color: var(--black);
+    background: var(--yellow);
+    border: 1px solid var(--black);
+    border-radius: 6px 8px 5px 7px;
+    font-size: 8px;
+    font-weight: 1000;
+}
+
+.repair-item p {
+    margin-top: 4px;
+    padding: 8px 9px;
+    color: white;
+    background: var(--red);
+    border-radius: 8px 10px 7px 9px;
+    font-size: 8px;
+    line-height: 1.35;
+    font-weight: 800;
+    text-align: center;
+}
+
+.repair-wait,
+.laptop-note {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 7px;
+    margin-top: 9px;
+    padding: 7px 8px;
+    background: #fff0a8;
+    border-radius: 6px;
+    font-size: 7px;
+    font-weight: 900;
+}
+
+.repair-wait span,
+.laptop-note span {
+    color: var(--red);
+    font-size: 13px;
+}
+
+.laptop-card {
+    margin-top: 14px;
+}
+
+.laptop-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+}
+
+.laptop-heading h3 {
+    flex: 1;
+    margin-bottom: 8px;
+}
+
+.laptop-heading span {
+    margin-bottom: 8px;
+    padding: 4px 6px;
+    background: var(--yellow);
+    border-radius: 10px;
+    font-size: 7px;
+    font-weight: 1000;
+}
+
+.laptop-item {
+    margin-bottom: 8px;
+}
+
+.laptop-item strong {
+    display: inline-block;
+    padding: 5px 7px;
+    color: white;
+    background: var(--red);
+    border: 1px solid var(--black);
+    border-radius: 6px 8px 5px 7px;
+    font-size: 8px;
+}
+
+.laptop-item p {
+    margin-top: 4px;
+    padding: 8px;
+    background: var(--yellow);
+    border-radius: 7px 9px 6px 8px;
+    font-size: 8px;
+    font-weight: 800;
+    text-align: center;
+}
+
+.repair-standards {
+    padding-top: 5px;
+}
+
+.standards-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+}
+
+.standard-card {
+    min-height: 112px;
+    padding: 10px;
+    background: white;
+    border: 1.5px solid var(--black);
+    border-radius: 11px 9px 12px 8px;
+    box-shadow: 2px 3px 0 var(--black);
+}
+
+.standard-mark {
+    display: block;
+    width: 21px;
+    height: 21px;
+    margin-bottom: 7px;
+    border: 1px solid var(--black);
+    border-radius: 6px 8px 5px 7px;
+}
+
+.standard-mark.yellow { background: var(--yellow); }
+.standard-mark.red { background: var(--red); }
+.standard-mark.lavender { background: #e8e4ef; }
+.standard-mark.cream { background: #ffe39a; }
+
+.standard-card h3 {
+    margin-bottom: 4px;
+    font-size: 9px;
+    font-weight: 1000;
+}
+
+.standard-card p {
+    font-size: 7px;
+    line-height: 1.45;
+    font-weight: 600;
+}
+
+.repair-consult {
+    padding-top: 5px;
+}
+
+.consult-box {
+    padding: 12px;
+    background: white;
+    border: 1.5px solid var(--black);
+    border-radius: 13px 10px 14px 9px;
+    box-shadow: 3px 4px 0 var(--black);
+}
+
+.consult-box > h3 {
+    padding: 10px 9px;
+    color: var(--black);
+    background: var(--yellow);
+    border: 1px solid var(--black);
+    border-radius: 8px 10px 7px 9px;
+    font-size: 11px;
+    line-height: 1.3;
+    font-weight: 1000;
+}
+
+.consult-box > p {
+    margin: 7px 0 12px;
+    font-size: 8px;
+    line-height: 1.45;
+    font-weight: 700;
+}
+
+.consult-form {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.consult-form > label {
+    margin-top: 5px;
+    color: #5b5368;
+    font-size: 7px;
+    font-weight: 1000;
+}
+
+.device-choice {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+}
+
+.device-choice label {
+    padding: 8px 5px;
+    background: #f1eef8;
+    border: 1px solid #d7d0e4;
+    border-radius: 7px;
+    text-align: center;
+    font-size: 8px;
+    font-weight: 900;
+}
+
+.device-choice input {
+    accent-color: var(--red);
+}
+
+.consult-form input[type="text"],
+.consult-form textarea {
+    width: 100%;
+    padding: 9px;
+    color: var(--black);
+    background: #f7f5fa;
+    border: 1px solid #d8d2e2;
+    border-radius: 7px;
+    outline: none;
+    font: inherit;
+    font-size: 8px;
+}
+
+.consult-form textarea {
+    resize: vertical;
+}
+
+.consult-form button {
+    margin-top: 5px;
+    padding: 10px;
+    color: white;
+    background: #c90024;
+    border: 1.5px solid var(--black);
+    border-radius: 8px 10px 7px 9px;
+    box-shadow: 2px 3px 0 var(--black);
+    font-size: 8px;
+    font-weight: 1000;
+}
+
+.consult-form > small {
+    text-align: center;
+    font-size: 7px;
+    font-weight: 700;
+}
+
+.visit-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 5% 22px;
+    padding: 12px;
+    background: white;
+    border: 1.5px solid var(--black);
+    border-radius: 12px 10px 13px 9px;
+    box-shadow: 2px 3px 0 var(--black);
+}
+
+.visit-icon {
+    width: 27px;
+    height: 27px;
+    flex: 0 0 27px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--yellow);
+    font-size: 25px;
+}
+
+.visit-card h3 {
+    margin-bottom: 3px;
+    font-size: 9px;
+    font-weight: 1000;
+}
+
+.visit-card p {
+    font-size: 7px;
+    line-height: 1.4;
+}
+
+@media (min-width: 768px) {
+    .repair-hero,
+    .repair-section,
+    .repair-standards,
+    .repair-consult,
+    .visit-card {
+        max-width: 650px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .repair-section,
+    .repair-standards,
+    .repair-consult {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .repair-photo {
+        height: 220px;
+    }
+}
+
+
+/* =========================================
+   SERVICE & REPAIR — VISUAL REFINEMENT
+   Tetap memakai palet IIK CELLCOM:
+   merah, kuning, putih, hitam, lavender
+========================================= */
+
+.service-page {
+    background: var(--lavender);
+    color: var(--black);
+}
+
+.repair-hero {
+    margin: 14px 5% 22px;
+    padding: 15px;
+    border: 1.5px solid var(--black);
+    border-radius: 18px 13px 19px 12px;
+    box-shadow: 4px 5px 0 var(--black);
+    background:
+        radial-gradient(circle at 100% 0%, rgba(255,202,5,.24) 0 54px, transparent 55px),
+        #fff;
+}
+
+.repair-promo {
+    margin: -15px -15px 14px;
+    padding: 8px 13px;
+    color: #fff;
+    background: var(--red);
+    border: 0;
+    border-radius: 16px 11px 0 0;
+    font-size: 8px;
+    letter-spacing: .35px;
+}
+
+.repair-label {
+    padding: 6px 10px;
+    background: #fff0a8;
+    border: 1px solid #d9ad00;
+    border-radius: 20px 15px 18px 13px;
+    font-size: 8px;
+}
+
+.repair-warranty {
+    top: 43px;
+    right: 12px;
+    padding: 6px 9px;
+    border-radius: 8px 12px 8px 11px;
+    box-shadow: 2px 2px 0 var(--black);
+}
+
+.repair-hero h1 {
+    max-width: 290px;
+    margin: 13px 0 8px;
+    font-size: clamp(24px, 7vw, 30px);
+    line-height: 1.04;
+    letter-spacing: -.5px;
+}
+
+.repair-hero p {
+    max-width: 520px;
+    color: #514b42;
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+.repair-hero-stats {
+    gap: 9px;
+    margin-top: 14px;
+}
+
+.repair-hero-stats div {
+    padding: 9px 7px;
+    background: #fff8dc;
+    border: 1px solid #ead58a;
+    border-radius: 10px 13px 9px 12px;
+}
+
+.repair-hero-stats strong {
+    color: var(--red);
+    font-size: 9px;
+}
+
+.repair-hero-stats span {
+    margin-top: 3px;
+    font-size: 9px;
+}
+
+.repair-section,
+.repair-standards,
+.repair-consult {
+    padding: 9px 5% 20px;
+}
+
+.repair-section-title {
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.section-number {
+    width: 23px;
+    height: 23px;
+    flex-basis: 23px;
+    border-radius: 7px 9px 6px 8px;
+    box-shadow: 2px 2px 0 var(--black);
+    font-size: 9px;
+}
+
+.repair-section-title h2 {
+    font-size: 14px;
+    letter-spacing: -.2px;
+}
+
+.repair-card {
+    margin-bottom: 17px;
+    padding: 8px;
+    border-radius: 16px 12px 17px 11px;
+    box-shadow: 3px 4px 0 var(--black);
+}
+
+.repair-photo {
+    height: 155px;
+    border-radius: 10px 8px 11px 7px;
+    object-position: center;
+}
+
+.repair-location {
+    margin-top: -19px;
+    margin-left: 9px;
+    padding: 5px 9px;
+    border-radius: 7px 9px 6px 8px;
+    box-shadow: 1px 2px 0 var(--black);
+    font-size: 7px;
+}
+
+.repair-card-content {
+    padding: 13px 7px 7px;
+}
+
+.repair-card-content h3 {
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.repair-subtitle {
+    margin: 0 0 9px;
+    padding: 6px 8px;
+    color: #5c4b00;
+    background: #fff6d5;
+    border-left: 3px solid var(--yellow);
+    border-radius: 4px 7px 7px 4px;
+    font-size: 7px;
+    letter-spacing: .35px;
+}
+
+.repair-item {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 5px;
+    margin: 0 0 9px;
+    padding: 9px;
+    background: #f7f5fb;
+    border: 1px solid #e9e4f0;
+    border-radius: 9px 12px 8px 10px;
+}
+
+.repair-item strong {
+    width: fit-content;
+    max-width: 100%;
+    padding: 5px 8px;
+    color: #211d12;
+    background: var(--yellow);
+    border: 0;
+    border-radius: 6px 9px 6px 8px;
+    font-size: 8px;
+}
+
+.repair-item p {
+    margin: 0;
+    padding: 0;
+    color: #5b5662;
+    background: transparent;
+    border-radius: 0;
+    font-size: 8px;
+    line-height: 1.45;
+    font-weight: 600;
+    text-align: left;
+}
+
+.repair-wait,
+.laptop-note {
+    margin-top: 11px;
+    padding: 9px 10px;
+    color: #443700;
+    background: #fff2b8;
+    border: 1px solid #efd66f;
+    border-radius: 8px 11px 7px 10px;
+    font-size: 8px;
+}
+
+.laptop-card {
+    margin-top: 0;
+    background: #fff;
+}
+
+.laptop-heading {
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.laptop-heading h3 {
+    margin: 0;
+    text-align: left;
+    font-size: 14px;
+}
+
+.laptop-heading span {
+    margin: 0;
+    padding: 5px 8px;
+    color: #211d12;
+    background: #ffe39a;
+    border: 1px solid #e4c46d;
+    border-radius: 20px;
+    font-size: 7px;
+}
+
+.laptop-item {
+    display: grid;
+    gap: 5px;
+    margin: 0 0 9px;
+    padding: 9px;
+    background: #fff9e8;
+    border: 1px solid #f0e2b6;
+    border-radius: 9px 12px 8px 10px;
+}
+
+.laptop-item strong {
+    width: fit-content;
+    max-width: 100%;
+    padding: 5px 8px;
+    color: white;
+    background: var(--red);
+    border: 0;
+    border-radius: 6px 9px 6px 8px;
+    font-size: 8px;
+    line-height: 1.25;
+}
+
+.laptop-item p {
+    margin: 0;
+    padding: 0;
+    color: #514b42;
+    background: transparent;
+    border-radius: 0;
+    font-size: 8px;
+    line-height: 1.45;
+    font-weight: 700;
+    text-align: left;
+}
+
+.repair-standards {
+    padding-top: 7px;
+}
+
+.standards-grid {
+    gap: 10px;
+}
+
+.standard-card {
+    min-height: 128px;
+    padding: 12px;
+    border-radius: 13px 10px 14px 9px;
+    box-shadow: 2px 3px 0 var(--black);
+}
+
+.standard-mark {
+    width: 25px;
+    height: 25px;
+    margin-bottom: 9px;
+    border-radius: 7px 9px 6px 8px;
+    box-shadow: 1px 1px 0 var(--black);
+}
+
+.standard-card h3 {
+    margin-bottom: 5px;
+    font-size: 10px;
+}
+
+.standard-card p {
+    color: #5b5662;
+    font-size: 8px;
+    line-height: 1.5;
+}
+
+.repair-consult {
+    padding-top: 5px;
+}
+
+.consult-box {
+    padding: 13px;
+    border-radius: 15px 11px 16px 10px;
+    box-shadow: 3px 4px 0 var(--black);
+}
+
+.consult-box > h3 {
+    padding: 12px;
+    font-size: 12px;
+    text-align: center;
+}
+
+.consult-box > p {
+    margin: 9px 2px 13px;
+    color: #5b5662;
+    font-size: 9px;
+    text-align: center;
+}
+
+.consult-form {
+    gap: 8px;
+}
+
+.consult-form > label {
+    margin-top: 7px;
+    color: #393342;
+    font-size: 8px;
+}
+
+.device-choice {
+    gap: 8px;
+}
+
+.device-choice label {
+    padding: 10px 7px;
+    border-radius: 8px 10px 7px 9px;
+    font-size: 9px;
+}
+
+.consult-form input[type="text"],
+.consult-form textarea {
+    padding: 11px;
+    border-radius: 8px 10px 7px 9px;
+    font-size: 9px;
+}
+
+.consult-form button {
+    margin-top: 8px;
+    padding: 12px;
+    border-radius: 9px 12px 8px 11px;
+    box-shadow: 3px 3px 0 var(--black);
+    font-size: 9px;
+}
+
+.consult-form > small {
+    color: #625b69;
+    font-size: 8px;
+}
+
+.visit-card {
+    gap: 12px;
+    margin-top: 2px;
+    padding: 13px;
+    border-radius: 13px 10px 14px 9px;
+}
+
+.visit-icon {
+    width: 34px;
+    height: 34px;
+    flex-basis: 34px;
+    border-radius: 50%;
+    background: #ffe39a;
+    border: 1px solid #e5c86f;
+    font-size: 17px;
+}
+
+.visit-card h3 {
+    font-size: 10px;
+}
+
+.visit-card p {
+    color: #5b5662;
+    font-size: 8px;
+    line-height: 1.5;
+}
+
+@media (min-width: 600px) {
+    .repair-hero,
+    .repair-section,
+    .repair-standards,
+    .repair-consult,
+    .visit-card {
+        max-width: 680px;
+    }
+
+    .repair-photo {
+        height: 230px;
+    }
+
+    .repair-card-content {
+        padding: 15px 12px 10px;
+    }
+
+    .repair-item,
+    .laptop-item {
+        grid-template-columns: minmax(160px, .85fr) minmax(0, 1.15fr);
+        align-items: center;
+    }
+
+    .repair-item p,
+    .laptop-item p {
+        text-align: right;
+    }
+}
+
+@media (max-width: 360px) {
+    .repair-hero h1 {
+        font-size: 23px;
+    }
+
+    .repair-photo {
+        height: 130px;
+    }
+
+    .repair-item,
+    .laptop-item {
+        padding: 8px;
+    }
+}
+/* POP UP PROMO PADA FOTO SERVICE */
+
+.repair-photo-wrap {
+    position: relative;
+    width: 100%;
+    margin: 0;
+    isolation: isolate;
+}
+
+.repair-photo-wrap .repair-photo {
+    display: block;
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+    border-radius: 10px 8px 11px 9px;
+}
+
+/* Pop up utama */
+.photo-pop {
+    position: absolute;
+    z-index: 5;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    max-width: calc(100% - 20px);
+    padding: 8px 12px;
+    border: none;
+    border-radius: 11px 14px 9px 12px;
+    box-shadow: 3px 4px 0 #171717;
+    font-size: 8px;
+    line-height: 1.2;
+    font-weight: 1000;
+}
+
+/* Pop up kanan atas */
+.photo-pop-top {
+    top: 10px;
+    right: 10px;
+    color: #d7192d;
+    background: #fff;
+    transform: rotate(3deg);
+}
+
+/* Pop up kiri bawah */
+.photo-pop-location {
+    left: 10px;
+    bottom: 10px;
+    color: #171717;
+    background: #ffcf18;
+    transform: rotate(-2deg);
+}
+
+/* Tampilan layar besar */
+@media (min-width: 768px) {
+    .repair-photo-wrap .repair-photo {
+        height: 220px;
+    }
+
+    .photo-pop {
+        padding: 9px 14px;
+        font-size: 10px;
+    }
+
+    .photo-pop-top {
+        top: 14px;
+        right: 14px;
+    }
+
+    .photo-pop-location {
+        left: 14px;
+        bottom: 14px;
+    }
+}
+
+/* Tampilan HP kecil */
+@media (max-width: 360px) {
+    .repair-photo-wrap .repair-photo {
+        height: 125px;
+    }
+
+    .photo-pop {
+        padding: 6px 8px;
+        font-size: 7px;
+    }
+}
+/* =========================================
+   CENTER CONTENT SERVICE PAGE
+========================================= */
+
+@media (min-width: 600px) {
+    .repair-hero,
+    .repair-section,
+    .repair-standards,
+    .repair-consult,
+    .visit-card {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .repair-hero,
+    .repair-section,
+    .repair-standards,
+    .repair-consult,
+    .visit-card {
+        width: calc(100% - 40px);
+        max-width: 680px;
+    }
+}

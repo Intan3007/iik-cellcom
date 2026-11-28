@@ -1,0 +1,122 @@
+
+/* =========================================
+   IIK CELLCOM - BORDER STYLE CABANG
+   Semua halaman menggunakan gaya yang sama
+========================================= */
+
+:root {
+    --iik-ink: #171717;
+    --iik-shadow-x: 4px;
+    --iik-shadow-y: 5px;
+}
+
+/* KARTU DAN CONTAINER */
+.feature-card,
+.catalog-card,
+.branch-card,
+.testimonial-card,
+.digital-card,
+.repair-hero,
+.repair-card,
+.standard-card,
+.consult-box,
+.visit-card,
+.how-to,
+.why-digital,
+.calculator,
+.calculator-result,
+.services-stat,
+.services-cta,
+.final-cta,
+.promo-strip,
+.repair-hero-stats div,
+.outlet-card,
+.gallery-grid figure,
+.delivery-section,
+.branch-cta {
+    border: none !important;
+    box-shadow: 4px 5px 0 var(--iik-ink) !important;
+}
+
+/* FOTO DAN GAMBAR */
+.hero-image img,
+.repair-photo,
+.accessory-visual,
+.why-digital-visual,
+.outlet-photo img,
+.gallery-grid img {
+    border: none !important;
+}
+
+/* TOMBOL */
+.btn-red,
+.btn-yellow,
+.btn-gray,
+.digital-action,
+.outlet-wa,
+.outlet-maps,
+.cta-button,
+.services-cta .btn-yellow,
+.consult-form button {
+    border: none !important;
+    box-shadow: 3px 4px 0 var(--iik-ink) !important;
+}
+
+/* LABEL DAN BADGE */
+.section-number,
+.repair-label,
+.repair-warranty,
+.repair-location,
+.branch-badge,
+.testimonial-badge,
+.image-badge,
+.image-caption,
+.services-eyebrow,
+.services-cta-label,
+.delivery-label,
+.outlet-photo-label {
+    border: none !important;
+}
+
+/* FILTER CABANG */
+.filter-btn {
+    border: none !important;
+    box-shadow: 2px 3px 0 var(--iik-ink) !important;
+}
+
+/* VARIASI SUDUT KARTU */
+.feature-card:nth-child(even),
+.catalog-card:nth-child(even),
+.standard-card:nth-child(even),
+.testimonial-card:nth-child(even) {
+    border-radius: 13px 17px 11px 15px;
+}
+
+/* HEADER DAN MENU TETAP TERPISAH */
+.header {
+    border-bottom: 3px solid var(--iik-ink);
+}
+
+.hamburger,
+.chat-icon {
+    border: 2px solid var(--iik-ink);
+    box-shadow: 4px 4px 0 var(--iik-ink);
+}
+.about-story,
+.about-vision,
+.about-values,
+.vision-card,
+.mission-card,
+.value-card,
+.story-quote,
+.about-closing {
+    border: none !important;
+    box-shadow: 4px 5px 0 var(--iik-ink) !important;
+}
+
+.about-story-image,
+.about-hero-badge,
+.about-button {
+    border: none !important;
+    box-shadow: 3px 4px 0 var(--iik-ink) !important;
+}
