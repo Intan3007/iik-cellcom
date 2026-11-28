@@ -1807,3 +1807,17 @@ input[type="button"]:active {
 body.menu-open {
     overflow: hidden;
 }
+/* PAKSA WEBSITE TETAP LIGHT MODE */
+
+:root {
+    color-scheme: light;
+}
+
+html {
+    color-scheme: light;
+    background-color: #ffffff;
+}
+
+body {
+    background-color: #ffffff;
+}
